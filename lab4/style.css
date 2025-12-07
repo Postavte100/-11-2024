@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#header {
+  height: 100px;
+  background: #ccc;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-left: 20px;
+}
+
+#mainBlock {
+  height: 500px;
+  display: flex;
+}
+
+#leftPanel, #content, #rightPanel {
+  width: 33%;
+  position: relative;
+}
+
+#leftPanel { background: #e3f2fd; }
+#content { background: #fce4ec; }
+#rightPanel { background: #e8f5e9; }
+
+#footer {
+  height: 100px;
+  background: #ddd;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.loader {
+  border: 8px solid #f3f3f3;
+  border-top: 8px solid #555;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  position: absolute;
+  top: 40%;
+  left: 40%;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+button {
+  cursor: pointer;
+  padding: 6px 12px;
+}

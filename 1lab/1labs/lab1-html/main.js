@@ -1,0 +1,2 @@
+console.log("Main.js (sync) executed");
+
